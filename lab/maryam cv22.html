@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>maryam qasim - Artificial Intelligence Student CV</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap');
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f7f6;
+            display: flex;
+            justify-content: center;
+            padding: 2rem 0;
+        }
+        .cv-container {
+            width: 100%;
+            max-width: 900px;
+            background-color: white;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+            border-radius: 12px;
+            overflow: hidden;
+            display: flex;
+            min-height: 100vh;
+        }
+        /* Style for the main content section */
+        .main-content {
+            flex-grow: 1;
+            padding: 2.5rem 2rem;
+        }
+        /* Style for the sidebar (Contact/Skills/Interests) */
+        .sidebar {
+            width: 300px; /* Fixed width for desktop */
+            background-color: #2f0b32; /* Deep blue/navy background */
+            color: #e5e7eb;
+            padding: 2.5rem 2rem;
+        }
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .cv-container {
+                flex-direction: column;
+                min-height: auto;
+            }
+            .sidebar {
+                width: 100%; /* Full width on mobile */
+                padding: 1.5rem;
+            }
+            .main-content {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="cv-container">
+    
+    <!-- Sidebar - Contact, Skills, Interests -->
+    <div class="sidebar">
+        <!-- Contact Information (Not provided in source, using placeholder) -->
+        <div class="mb-8">
+            <h3 class="text-xl font-bold border-b border-gray-500 pb-2 mb-4 text-white uppercase tracking-wider">Contact</h3>
+            <p class="text-sm mb-2"><strong class="font-medium">Phone:</strong> +92 03197645825</p>
+            <p class="text-sm mb-2"><strong class="font-medium">Email:</strong> maryam qasim@example.com</p>
+            <p class="text-sm mb-2"><strong class="font-medium">LinkedIn:</strong> /in/Maryam qasim</p>
+            <p class="text-sm"><strong class="font-medium">Location:</strong> Kamra, Pakistan</p>
+        </div>
+
+        <!-- Abilities -->
+        <div class="mb-8">
+            <h3 class="text-xl font-bold border-b border-gray-500 pb-2 mb-4 text-white uppercase tracking-wider">Skills</h3>
+            <ul class="space-y-2 text-sm">
+                <li class="flex items-center">
+                    <svg class="w-4 h-4 mr-2 text-green-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                    Managing time efficiently
+                </li>
+                <li class="flex items-center">
+                    <svg class="w-4 h-4 mr-2 text-green-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                    Adapting to new situations
+                </li>
+                <li class="flex items-center">
+                    <svg class="w-4 h-4 mr-2 text-green-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                    Analyzing problems and developing solutions
+                </li>
+                <li class="flex items-center">
+                    <svg class="w-4 h-4 mr-2 text-green-400 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                    Ability to work collaboratively
+                </li>
+            </ul>
+        </div>
+
+        <!-- Interests -->
+        <div class="mb-8">
+            <h3 class="text-xl font-bold border-b border-gray-500 pb-2 mb-4 text-white uppercase tracking-wider">Interests</h3>
+            <ul class="list-disc list-inside space-y-2 text-sm pl-2">
+                <li>Focusing on myself</li>
+                <li>Travelling</li>
+                <li>painting</li>
+            </ul>
+        </div>
+
+        <!-- Technical Skills (Suggested section for an AI student) -->
+        <div>
+            <h3 class="text-xl font-bold border-b border-gray-500 pb-2 mb-4 text-white uppercase tracking-wider">Technical Proficiency</h3>
+            <ul class="list-disc list-inside space-y-2 text-sm pl-2">
+                <li>Machine Learning Concepts</li>
+                <li>roboting</li>
+                <li>Programming (e.g., C++)</li>
+                <li>Intelligent Systems</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- Main Content - Name, Objective, Education, Goals -->
+    <div class="main-content">
+        <!-- Name & Title -->
+        <header class="mb-10 pb-4 border-b-4 border-blue-600">
+            <h1 class="text-5xl font-extrabold text-gray-900 tracking-tighter">maryam qasim</h1>
+            <p class="text-xl text-blue-600 font-semibold mt-1">Aspiring Artificial Intelligence Engineer</p>
+        </header>
+
+        <!-- Objective -->
+        <section class="mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 border-b-2 border-gray-200 pb-1 mb-4 uppercase tracking-wider">Objective</h2>
+            <p class="text-gray-700 leading-relaxed text-base">
+                “To build a foundation in Artificial Intelligence and machine learning by gaining practical experience through academic projects and internships.”
+
+“Seeking an opportunity to learn and apply basic AI, Python, and data analysis skills in real-world tasks.”
+
+“To enhance problem-solving abilities in AI by working with latest technologies like Machine Learning, Deep Learning, and Data Science.”
+            </p>
+        </section>
+
+        <!-- Education -->
+        <section class="mb-8">
+            <h2 class="text-2xl font-bold text-gray-800 border-b-2 border-gray-200 pb-1 mb-4 uppercase tracking-wider">Education</h2>
+            
+            <!-- Degree 1 -->
+            <div class="flex justify-between items-start mb-4">
+                <div>
+                    <h3 class="text-lg font-semibold text-gray-900">BACHELORS IN ARTIFICIAL INTELLIGENCE</h3>
+                    <p class="text-gray-600 italic">Air University, Kamra</p>
+                </div>
+                <div class="text-sm font-medium text-gray-500 text-right">
+                    2025 - Present
+                </div>
+            </div>
+
+            <!-- Degree 2 -->
+            <div class="flex justify-between items-start mb-4">
+                <div>
+                    <h3 class="text-lg font-semibold text-gray-900">ICS</h3>
+                    <p class="text-gray-600 italic">mukabir college</p>
+                </div>
+                <div class="text-sm font-medium text-gray-500 text-right">
+                    2023 - 2025
+                </div>
+            </div>
+
+            <!-- Degree 3 -->
+            <div class="flex justify-between items-start mb-4">
+                <div>
+                    <h3 class="text-lg font-semibold text-gray-900">MATRICULATION</h3>
+                    <p class="text-gray-600 italic">bloom field</p>
+                </div>
+                <div class="text-sm font-medium text-gray-500 text-right">
+                    2021 - 2023
+                </div>
+            </div>
+        </section>
+
+        <!-- Goals -->
+        <section>
+            <h2 class="text-2xl font-bold text-gray-800 border-b-2 border-gray-200 pb-1 mb-4 uppercase tracking-wider">My Goals in Next Five Years</h2>
+            <ul class="list-disc list-inside space-y-2 text-gray-700 pl-4">
+                <li>Gain strong knowledge and skills in my field to build a successful career.</li>
+                <li>Develop a professional network and work on real projects to improve experience.</li>
+                <li>To lead AI-driven projects and collaborate with interdisciplinary teams</li>
+            </ul>
+        </section>
+        
+    </div>
+</div>
+
+</body>
+</html>
